@@ -1,0 +1,463 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pokémon Fan Club</title>
+  <link rel="stylesheet" href="src/output.css">
+  <link rel="icon" type="image/x-icon" href="pokeball.png">
+</head>
+<body class="min-h-screen bg-[#ffef78] text-slate-900">
+  <nav class="bg-red-600 text-white shadow-lg shadow-red-300/30">
+    <div class="max-w-6xl mx-auto px-4 py-4 flex flex-wrap items-center justify-between gap-4">
+      <a href="#home" class="group flex items-center gap-3 text-xl font-bold tracking-wide text-yellow-100 transition hover:text-yellow-200">
+        <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/150.png" alt="Mewtwo" class="h-12 w-12 rounded-full ring-4 ring-yellow-200 transition duration-300 group-hover:scale-110 group-hover:ring-yellow-300 shadow-xl" style="box-shadow: 0 0 22px rgba(252,211,77,0.8);" />
+        Pokémon Fan Club
+      </a>
+      <ul class="flex flex-wrap items-center gap-4 text-sm">
+        <li><a class="transition hover:text-yellow-200" href="#home">Home</a></li>
+        <li><a class="transition hover:text-yellow-200" href="#about">About</a></li>
+        <li><a class="transition hover:text-yellow-200" href="#pokemon">Pokemon</a></li>
+        <li><a class="transition hover:text-yellow-200" href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <header id="home" class="relative overflow-hidden bg-linear-to-r from-yellow-300 via-red-500 to-red-700 text-slate-900">
+    <div class="absolute inset-0 pointer-events-none" style="background: radial-gradient(circle at top left, rgba(255,255,255,0.45), transparent 30%), linear-gradient(180deg, rgba(255,255,255,0.12), rgba(255,255,255,0));"></div>
+    <div class="absolute inset-0 bg-center bg-cover opacity-40 mix-blend-screen" style="background-image: url('chrismaguirang-pokemon-5975183.jpg');"></div>
+    <div class="relative max-w-6xl mx-auto px-4 py-20 flex flex-col-reverse gap-12 lg:flex-row lg:items-center">
+      <div class="lg:w-1/2">
+        <span class="inline-flex items-center rounded-full bg-white/20 px-4 py-2 text-sm uppercase tracking-[0.2em] text-slate-950 shadow-sm">POKEMON CLUB ZONE</span>
+        <h1 class="mt-6 text-4xl font-extrabold tracking-tight sm:text-5xl">Welcome to the Pokémon World</h1>
+        <p class="mt-6 text-lg leading-8 text-slate-100 max-w-xl">Discover amazing creatures, iconic trainers, and the adventure that awaits every Pokémon fan in a world full of color, strategy, and fun.</p>
+        <div class="mt-8 flex flex-wrap gap-4">
+          <a href="#pokemon" class="inline-flex items-center justify-center rounded-full bg-yellow-400 px-6 py-3 text-sm font-semibold text-slate-900 transition hover:bg-yellow-300">View Pokemon</a>
+          <a href="#about" class="inline-flex items-center justify-center rounded-full border border-yellow-200 bg-red-600 px-6 py-3 text-sm font-semibold text-yellow-100 transition hover:bg-red-500">Learn More</a>
+        </div>
+      </div>
+      <div class="lg:w-1/2 flex justify-center">
+        <div class="relative w-72 h-72">
+          <div class="absolute inset-0 rounded-full bg-yellow-300/40 blur-3xl"></div>
+          <div class="absolute inset-12 rounded-full border border-yellow-200/70"></div>
+          <div class="relative mx-auto flex h-72 w-72 items-center justify-center overflow-hidden rounded-full bg-yellow-200 shadow-2xl ring-4 ring-red-300/70">
+            <img src="https://assets.pokemon.com/assets/cms2/img/pokedex/full/025.png" alt="Pikachu" class="h-full w-full object-contain" />
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <section id="about" class="max-w-6xl mx-auto px-4 py-16">
+    <div class="grid gap-8 lg:grid-cols-[1.4fr_1fr]">
+      <div class="rounded-4xl bg-red-50 p-10 shadow-2xl transition-transform duration-300 hover:-translate-y-2">
+        <h2 class="text-4xl font-extrabold mb-4 text-red-700 drop-shadow-[0_0_18px_rgba(251,146,60,0.75)]">About Pokemon</h2>
+        <p class="text-slate-800 leading-8 text-lg">Pokemon are mysterious creatures that live in the wild or alongside trainers. They spark adventure, teamwork, and the excitement of discovering new abilities.</p>
+        <p class="mt-6 text-slate-700 leading-8">Every region is full of new friends, epic battles, and powerful stories — from Kanto to Galar. Learn how to build your team, use type advantages, and catch legendary Pokemon like a true professor.</p>
+        <p class="mt-6 text-slate-700 leading-8">The world of Pokemon is always growing: each generation adds new species, new strategies, and new heroes. Great trainers study their Pokemon's strengths, respect their opponents, and never stop exploring.</p>
+        <p class="mt-6 text-slate-700 leading-8">There are rare items, hidden moves, and evolution stones hidden all over the regions. A curious trainer explores every corner, reads every Pokedex entry, and listens closely to their Pokemon’s story.</p>
+        <p class="mt-6 text-slate-700 leading-8">From rookie trainers to League Champions, the best journey is one filled with battles, friendships, and the thrill of discovering new Pokemon every day.</p>
+        <div class="mt-10 overflow-hidden rounded-[2rem] border border-red-100 shadow-xl">
+          <img src="https://assets.pokemon.com/assets/cms2/img/pokedex/full/006.png" alt="Charizard official artwork" loading="lazy" class="w-full object-cover transition duration-500 hover:scale-[1.02]" />
+          <div class="bg-gradient-to-t from-slate-950/85 to-transparent px-5 py-4 text-white">
+            <p class="font-semibold">Legendary trainer adventure captured in stunning detail and color.</p>
+          </div>
+        </div>
+        <div class="mt-8 grid gap-4 sm:grid-cols-2 xl:grid-cols-4">
+          <div class="rounded-3xl bg-sky-50 p-6 text-center border border-sky-100 shadow-sm transform transition duration-300 hover:-translate-y-1 hover:scale-[1.01]">
+            <p class="text-3xl font-bold text-blue-700">1000+</p>
+            <p class="mt-2 text-sm text-slate-500">Species</p>
+          </div>
+          <div class="rounded-3xl bg-blue-50 p-6 text-center border border-blue-100 shadow-sm transform transition duration-300 hover:-translate-y-1 hover:scale-[1.01]">
+            <p class="text-3xl font-bold text-sky-700">18</p>
+            <p class="mt-2 text-sm text-slate-500">Types</p>
+          </div>
+          <div class="rounded-3xl bg-indigo-50 p-6 text-center border border-indigo-100 shadow-sm transform transition duration-300 hover:-translate-y-1 hover:scale-[1.01]">
+            <p class="text-3xl font-bold text-indigo-700">8</p>
+            <p class="mt-2 text-sm text-slate-500">Regions</p>
+          </div>
+          <div class="rounded-3xl bg-yellow-50 p-6 text-center border border-yellow-100 shadow-sm transform transition duration-300 hover:-translate-y-1 hover:scale-[1.01]">
+            <p class="text-3xl font-bold text-yellow-700">12</p>
+            <p class="mt-2 text-sm text-slate-500">Gym Leagues</p>
+          </div>
+          <div class="rounded-3xl bg-emerald-50 p-6 text-center border border-emerald-100 shadow-sm transform transition duration-300 hover:-translate-y-1 hover:scale-[1.01]">
+            <p class="text-3xl font-bold text-emerald-700">7</p>
+            <p class="mt-2 text-sm text-slate-500">Legendary Types</p>
+          </div>
+          <div class="rounded-3xl bg-pink-50 p-6 text-center border border-pink-100 shadow-sm transform transition duration-300 hover:-translate-y-1 hover:scale-[1.01]">
+            <p class="text-3xl font-bold text-pink-700">24/7</p>
+            <p class="mt-2 text-sm text-slate-500">Trainer passion</p>
+          </div>
+          <div class="rounded-3xl bg-violet-50 p-6 text-center border border-violet-100 shadow-sm transform transition duration-300 hover:-translate-y-1 hover:scale-[1.01]">
+            <p class="text-3xl font-bold text-violet-700">150+</p>
+            <p class="mt-2 text-sm text-slate-500">Evolution moves</p>
+          </div>
+          <div class="rounded-3xl bg-amber-50 p-6 text-center border border-amber-100 shadow-sm transform transition duration-300 hover:-translate-y-1 hover:scale-[1.01]">
+            <p class="text-3xl font-bold text-amber-700">300+</p>
+            <p class="mt-2 text-sm text-slate-500">Trainer badges</p>
+          </div>
+        </div>
+      </div>
+      <div class="rounded-4xl bg-linear-to-br from-sky-100 to-blue-100 p-10 shadow-inner ring-1 ring-white/80">
+        <div class="space-y-6">
+          <div class="rounded-3xl bg-white/90 p-6 shadow-sm border border-slate-200 transform transition duration-300 hover:-translate-y-1 hover:scale-[1.01]">
+            <h3 class="text-xl font-semibold text-slate-900">Pokemon Professor Notes</h3>
+            <p class="mt-2 text-slate-600">Train with heart and strategy. Electric Pokemon love fast moves, while rock types hold strong in battles.</p>
+          </div>
+          <div class="rounded-3xl bg-white/90 p-6 shadow-sm border border-slate-200 transform transition duration-300 hover:-translate-y-1 hover:scale-[1.01]">
+            <h3 class="text-xl font-semibold text-slate-900">Team-building tips</h3>
+            <p class="mt-2 text-slate-600">Use diverse types to cover weaknesses. A balanced team makes even legendary foes easier to face.</p>
+          </div>
+          <div class="rounded-3xl bg-white/90 p-6 shadow-sm border border-slate-200 transform transition duration-300 hover:-translate-y-1 hover:scale-[1.01]">
+            <h3 class="text-xl font-semibold text-slate-900">Wild exploration</h3>
+            <p class="mt-2 text-slate-600">Search forests, caves, and storms. Hidden Pokemon appear where the weather is wild and the trainer's spirit is brave.</p>
+          </div>
+          <div class="rounded-3xl bg-white/90 p-6 shadow-sm border border-slate-200 transform transition duration-300 hover:-translate-y-1 hover:scale-[1.01]">
+            <h3 class="text-xl font-semibold text-slate-900">Legendary hints</h3>
+            <p class="mt-2 text-slate-600">Lightning and mystery follow the rarest Pokemon. Keep your team charged and your Pokeballs ready.</p>
+          </div>
+          <div class="rounded-3xl bg-white/90 p-6 shadow-sm border border-slate-200 transform transition duration-300 hover:-translate-y-1 hover:scale-[1.01]">
+            <h3 class="text-xl font-semibold text-slate-900">Professor's pick</h3>
+            <p class="mt-2 text-slate-600">Pikachu is a perfect starter for trainers who love speed, sparkle, and shocking surprises.</p>
+          </div>
+          <div class="rounded-3xl bg-white/90 p-6 shadow-sm border border-slate-200 transform transition duration-300 hover:-translate-y-1 hover:scale-[1.01]">
+            <h3 class="text-xl font-semibold text-slate-900">Glow of friendship</h3>
+            <p class="mt-2 text-slate-600">Pokemon grow stronger with friendship. Treat each one kindly and their bonds will help you win every battle.</p>
+          </div>
+          <div class="rounded-3xl bg-white/90 p-6 shadow-sm border border-slate-200 transform transition duration-300 hover:-translate-y-1 hover:scale-[1.01]">
+            <h3 class="text-xl font-semibold text-slate-900">Battle rhythm</h3>
+            <p class="mt-2 text-slate-600">Timing is everything. Learn when to guard, when to strike, and when to switch for the biggest advantage.</p>
+          </div>
+          <div class="rounded-3xl bg-white/90 p-6 shadow-sm border border-slate-200 transform transition duration-300 hover:-translate-y-1 hover:scale-[1.01]">
+            <h3 class="text-xl font-semibold text-slate-900">Champion mindset</h3>
+            <p class="mt-2 text-slate-600">Study your opponents, adapt quickly, and never give up. The best trainers grow stronger from every battle.</p>
+          </div>
+        </div>
+        <div class="mt-8 overflow-hidden rounded-[1.75rem] border border-slate-200 bg-white shadow-xl">
+          <img src="https://images.unsplash.com/photo-1511512578047-dfb367046420?auto=format&fit=crop&w=1000&q=80" alt="Pokemon trainer in forest" class="w-full object-cover h-56 transition duration-500 hover:scale-[1.02]" />
+          <div class="px-5 py-4">
+            <h3 class="text-lg font-semibold text-slate-900">Trainer Journey</h3>
+            <p class="mt-2 text-slate-600">A bold trainer explores wild lands and grows stronger with each step.</p>
+          </div>
+        </div>
+        <div class="mt-8 inline-flex items-center gap-3 rounded-full bg-yellow-100 px-5 py-3 text-sm font-semibold text-yellow-800 shadow-sm transform transition duration-300 hover:scale-105">
+          <span class="text-lg">✨</span>
+          Train hard, stay curious, and become a Pokémon champion one step at a time.
+        </div>
+      </div>
+    </div>
+
+  </section>
+
+  <article id="pokemon" class="max-w-6xl mx-auto px-4 py-16">
+    <div class="flex flex-col gap-8 lg:flex-row lg:items-end lg:justify-between">
+      <div>
+        <p class="text-sm uppercase tracking-[0.3em] text-sky-600">Featured creatures</p>
+        <h2 class="mt-3 text-3xl font-bold text-slate-900">Popular Pokemon</h2>
+        <p class="mt-2 text-xs uppercase tracking-[0.4em] text-slate-500">Gotta catch ’em all</p>
+      </div>
+      <p class="max-w-xl text-slate-600">These Pokemon are known for their strength, style, and epic battles. Scroll below to explore 100 classic Pokemon from the original Pokedex.</p>
+    </div>
+    <div class="mt-10 grid gap-8 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
+      <div class="group transform rounded-4xl bg-white p-6 shadow-2xl transition duration-300 hover:-translate-y-3 hover:scale-[1.02] hover:shadow-blue-200/50">
+        <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/25.png" alt="Pikachu" class="mx-auto h-44 w-full object-contain bg-slate-100 rounded-[1.25rem] p-4 transition duration-300 group-hover:scale-105">
+        <div class="mt-6">
+          <h3 class="text-2xl font-bold">Pikachu</h3>
+          <p class="mt-3 text-slate-600">The iconic electric mouse Pokemon beloved by trainers everywhere.</p>
+          <div class="mt-4 flex flex-wrap gap-2">
+            <span class="rounded-full bg-yellow-100 px-3 py-1 text-sm text-yellow-800">Electric</span>
+            <span class="rounded-full bg-slate-100 px-3 py-1 text-sm text-slate-700">Speed</span>
+          </div>
+        </div>
+      </div>
+      <div class="group transform rounded-4xl bg-white p-6 shadow-2xl transition duration-300 hover:-translate-y-3 hover:scale-[1.02] hover:shadow-orange-200/50">
+        <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/6.png" alt="Charizard" class="mx-auto h-44 w-full object-contain bg-slate-100 rounded-[1.25rem] p-4 transition duration-300 group-hover:scale-105">
+        <div class="mt-6">
+          <h3 class="text-2xl font-bold">Charizard</h3>
+          <p class="mt-3 text-slate-600">A fiery flying Pokemon known for its strength and blazing breath.</p>
+          <div class="mt-4 flex flex-wrap gap-2">
+            <span class="rounded-full bg-orange-100 px-3 py-1 text-sm text-orange-800">Fire</span>
+            <span class="rounded-full bg-slate-100 px-3 py-1 text-sm text-slate-700">Flying</span>
+          </div>
+        </div>
+      </div>
+      <div class="group transform rounded-4xl bg-white p-6 shadow-2xl transition duration-300 hover:-translate-y-3 hover:scale-[1.02] hover:shadow-emerald-200/50">
+        <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/3.png" alt="Venusaur" class="mx-auto h-44 w-full object-contain bg-slate-100 rounded-[1.25rem] p-4 transition duration-300 group-hover:scale-105">
+        <div class="mt-6">
+          <h3 class="text-2xl font-bold">Venusaur</h3>
+          <p class="mt-3 text-slate-600">A powerful grass and poison Pokemon with a massive flower on its back.</p>
+          <div class="mt-4 flex flex-wrap gap-2">
+            <span class="rounded-full bg-emerald-100 px-3 py-1 text-sm text-emerald-800">Grass</span>
+            <span class="rounded-full bg-pink-100 px-3 py-1 text-sm text-pink-800">Poison</span>
+          </div>
+        </div>
+      </div>
+      <div class="group transform rounded-4xl bg-white p-6 shadow-2xl transition duration-300 hover:-translate-y-3 hover:scale-[1.02] hover:shadow-sky-200/50">
+        <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/1.png" alt="Bulbasaur" class="mx-auto h-44 w-full object-contain bg-slate-100 rounded-[1.25rem] p-4 transition duration-300 group-hover:scale-105">
+        <div class="mt-6">
+          <h3 class="text-2xl font-bold">Bulbasaur</h3>
+          <p class="mt-3 text-slate-600">A gentle grass starter Pokemon with a seed on its back that grows as it battles.</p>
+          <div class="mt-4 flex flex-wrap gap-2">
+            <span class="rounded-full bg-emerald-100 px-3 py-1 text-sm text-emerald-800">Grass</span>
+            <span class="rounded-full bg-teal-100 px-3 py-1 text-sm text-teal-800">Poison</span>
+          </div>
+        </div>
+      </div>
+      <div class="group transform rounded-4xl bg-white p-6 shadow-2xl transition duration-300 hover:-translate-y-3 hover:scale-[1.02] hover:shadow-cyan-200/50">
+        <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/7.png" alt="Squirtle" class="mx-auto h-44 w-full object-contain bg-slate-100 rounded-[1.25rem] p-4 transition duration-300 group-hover:scale-105">
+        <div class="mt-6">
+          <h3 class="text-2xl font-bold">Squirtle</h3>
+          <p class="mt-3 text-slate-600">A water starter Pokemon known for its shell defense and powerful water moves.</p>
+          <div class="mt-4 flex flex-wrap gap-2">
+            <span class="rounded-full bg-sky-100 px-3 py-1 text-sm text-sky-800">Water</span>
+            <span class="rounded-full bg-slate-100 px-3 py-1 text-sm text-slate-700">Defense</span>
+          </div>
+        </div>
+      </div>
+      <div class="group transform rounded-4xl bg-white p-6 shadow-2xl transition duration-300 hover:-translate-y-3 hover:scale-[1.02] hover:shadow-pink-200/50">
+        <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/133.png" alt="Eevee" class="mx-auto h-44 w-full object-contain bg-slate-100 rounded-[1.25rem] p-4 transition duration-300 group-hover:scale-105">
+        <div class="mt-6">
+          <h3 class="text-2xl font-bold">Eevee</h3>
+          <p class="mt-3 text-slate-600">A versatile Pokemon that can evolve into many different elemental forms.</p>
+          <div class="mt-4 flex flex-wrap gap-2">
+            <span class="rounded-full bg-pink-100 px-3 py-1 text-sm text-pink-800">Normal</span>
+            <span class="rounded-full bg-slate-100 px-3 py-1 text-sm text-slate-700">Evolution</span>
+          </div>
+        </div>
+      </div>
+      <div class="group transform rounded-4xl bg-white p-6 shadow-2xl transition duration-300 hover:-translate-y-3 hover:scale-[1.02] hover:shadow-purple-200/50">
+        <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/39.png" alt="Jigglypuff" class="mx-auto h-44 w-full object-contain bg-slate-100 rounded-[1.25rem] p-4 transition duration-300 group-hover:scale-105">
+        <div class="mt-6">
+          <h3 class="text-2xl font-bold">Jigglypuff</h3>
+          <p class="mt-3 text-slate-600">A cute but powerful Pokemon that uses soothing songs to charm opponents.</p>
+          <div class="mt-4 flex flex-wrap gap-2">
+            <span class="rounded-full bg-pink-100 px-3 py-1 text-sm text-pink-800">Fairy</span>
+            <span class="rounded-full bg-slate-100 px-3 py-1 text-sm text-slate-700">Singing</span>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="mt-12 rounded-4xl bg-slate-50 p-8 shadow-2xl">
+      <div class="flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
+        <div>
+          <p class="text-sm uppercase tracking-[0.3em] text-sky-600">Expanded roster</p>
+          <h3 class="mt-2 text-2xl font-bold text-slate-900">Classic 100 Pokemon</h3>
+        </div>
+        <p class="max-w-2xl text-slate-600">Scroll through the first 100 Pokemon from the original Pokedex, each with its sprite and classic details.</p>
+      </div>
+      <div id="pokemon-grid" class="mt-8 grid gap-6 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
+        <div class="group transform rounded-4xl bg-white p-5 shadow-lg transition duration-300 hover:-translate-y-2 hover:scale-[1.01] hover:shadow-sky-200/50">
+          <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/143.png" alt="Snorlax" class="mx-auto h-36 w-full object-contain bg-slate-100 rounded-[1.25rem] p-4 transition duration-300 group-hover:scale-105">
+          <div class="mt-4">
+            <h3 class="text-xl font-semibold">Snorlax</h3>
+            <p class="mt-2 text-slate-600">A massive Normal-type Pokemon famous for blocking roads while asleep.</p>
+          </div>
+        </div>
+        <div class="group transform rounded-4xl bg-white p-5 shadow-lg transition duration-300 hover:-translate-y-2 hover:scale-[1.01] hover:shadow-purple-200/50">
+          <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/94.png" alt="Gengar" class="mx-auto h-36 w-full object-contain bg-slate-100 rounded-[1.25rem] p-4 transition duration-300 group-hover:scale-105">
+          <div class="mt-4">
+            <h3 class="text-xl font-semibold">Gengar</h3>
+            <p class="mt-2 text-slate-600">A mischievous Ghost/Poison type that loves surprises and shadow moves.</p>
+          </div>
+        </div>
+        <div class="group transform rounded-4xl bg-white p-5 shadow-lg transition duration-300 hover:-translate-y-2 hover:scale-[1.01] hover:shadow-red-200/50">
+          <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/150.png" alt="Mewtwo" class="mx-auto h-36 w-full object-contain bg-slate-100 rounded-[1.25rem] p-4 transition duration-300 group-hover:scale-105">
+          <div class="mt-4">
+            <h3 class="text-xl font-semibold">Mewtwo</h3>
+            <p class="mt-2 text-slate-600">A powerful Psychic Legendary created from Mew's DNA.</p>
+          </div>
+        </div>
+        <div class="group transform rounded-4xl bg-white p-5 shadow-lg transition duration-300 hover:-translate-y-2 hover:scale-[1.01] hover:shadow-cyan-200/50">
+          <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/149.png" alt="Dragonite" class="mx-auto h-36 w-full object-contain bg-slate-100 rounded-[1.25rem] p-4 transition duration-300 group-hover:scale-105">
+          <div class="mt-4">
+            <h3 class="text-xl font-semibold">Dragonite</h3>
+            <p class="mt-2 text-slate-600">A friendly Dragon/Flying type known for its speed and strength.</p>
+          </div>
+        </div>
+        <div class="group transform rounded-4xl bg-white p-5 shadow-lg transition duration-300 hover:-translate-y-2 hover:scale-[1.01] hover:shadow-pink-200/50">
+          <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/448.png" alt="Lucario" class="mx-auto h-36 w-full object-contain bg-slate-100 rounded-[1.25rem] p-4 transition duration-300 group-hover:scale-105">
+          <div class="mt-4">
+            <h3 class="text-xl font-semibold">Lucario</h3>
+            <p class="mt-2 text-slate-600">A Steel/Fighting Pokemon that senses auras and fights with precision.</p>
+          </div>
+        </div>
+        <div class="group transform rounded-4xl bg-white p-5 shadow-lg transition duration-300 hover:-translate-y-2 hover:scale-[1.01] hover:shadow-blue-200/50">
+          <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/130.png" alt="Gyarados" class="mx-auto h-36 w-full object-contain bg-slate-100 rounded-[1.25rem] p-4 transition duration-300 group-hover:scale-105">
+          <div class="mt-4">
+            <h3 class="text-xl font-semibold">Gyarados</h3>
+            <p class="mt-2 text-slate-600">A fierce Water/Flying Pokemon that evolves from Magikarp.</p>
+          </div>
+        </div>
+        <div class="group transform rounded-4xl bg-white p-5 shadow-lg transition duration-300 hover:-translate-y-2 hover:scale-[1.01] hover:shadow-emerald-200/50">
+          <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/151.png" alt="Mew" class="mx-auto h-36 w-full object-contain bg-slate-100 rounded-[1.25rem] p-4 transition duration-300 group-hover:scale-105">
+          <div class="mt-4">
+            <h3 class="text-xl font-semibold">Mew</h3>
+            <p class="mt-2 text-slate-600">A rare Psychic type that is said to contain the genetic code of all Pokemon.</p>
+          </div>
+        </div>
+        <div class="group transform rounded-4xl bg-white p-5 shadow-lg transition duration-300 hover:-translate-y-2 hover:scale-[1.01] hover:shadow-slate-200/50">
+          <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/658.png" alt="Greninja" class="mx-auto h-36 w-full object-contain bg-slate-100 rounded-[1.25rem] p-4 transition duration-300 group-hover:scale-105">
+          <div class="mt-4">
+            <h3 class="text-xl font-semibold">Greninja</h3>
+            <p class="mt-2 text-slate-600">A swift Water/Dark type famous for its ninja-like agility and style.</p>
+          </div>
+        </div>
+        <div class="group transform rounded-4xl bg-white p-5 shadow-lg transition duration-300 hover:-translate-y-2 hover:scale-[1.01] hover:shadow-red-200/50">
+          <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/131.png" alt="Lapras" class="mx-auto h-36 w-full object-contain bg-slate-100 rounded-[1.25rem] p-4 transition duration-300 group-hover:scale-105">
+          <div class="mt-4">
+            <h3 class="text-xl font-semibold">Lapras</h3>
+            <p class="mt-2 text-slate-600">A gentle Water/Ice type that can traverse both sea and land.</p>
+          </div>
+        </div>
+        <div class="group transform rounded-4xl bg-white p-5 shadow-lg transition duration-300 hover:-translate-y-2 hover:scale-[1.01] hover:shadow-orange-200/50">
+          <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/65.png" alt="Alakazam" class="mx-auto h-36 w-full object-contain bg-slate-100 rounded-[1.25rem] p-4 transition duration-300 group-hover:scale-105">
+          <div class="mt-4">
+            <h3 class="text-xl font-semibold">Alakazam</h3>
+            <p class="mt-2 text-slate-600">A brilliant Psychic type with the highest special attack of all Pokémon.</p>
+          </div>
+        </div>
+        <div class="group transform rounded-4xl bg-white p-5 shadow-lg transition duration-300 hover:-translate-y-2 hover:scale-[1.01] hover:shadow-yellow-200/50">
+          <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/24.png" alt="Arcanine" class="mx-auto h-36 w-full object-contain bg-slate-100 rounded-[1.25rem] p-4 transition duration-300 group-hover:scale-105">
+          <div class="mt-4">
+            <h3 class="text-xl font-semibold">Arcanine</h3>
+            <p class="mt-2 text-slate-600">A majestic Fire type known for its incredible speed and loyalty.</p>
+          </div>
+        </div>
+        <div class="group transform rounded-4xl bg-white p-5 shadow-lg transition duration-300 hover:-translate-y-2 hover:scale-[1.01] hover:shadow-green-200/50">
+          <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/112.png" alt="Rhyddon" class="mx-auto h-36 w-full object-contain bg-slate-100 rounded-[1.25rem] p-4 transition duration-300 group-hover:scale-105">
+          <div class="mt-4">
+            <h3 class="text-xl font-semibold">Rhyddon</h3>
+            <p class="mt-2 text-slate-600">A Rock/Ground type with impenetrable armor and devastating power.</p>
+          </div>
+        </div>
+        <div class="group transform rounded-4xl bg-white p-5 shadow-lg transition duration-300 hover:-translate-y-2 hover:scale-[1.01] hover:shadow-purple-200/50">
+          <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/76.png" alt="Golem" class="mx-auto h-36 w-full object-contain bg-slate-100 rounded-[1.25rem] p-4 transition duration-300 group-hover:scale-105">
+          <div class="mt-4">
+            <h3 class="text-xl font-semibold">Golem</h3>
+            <p class="mt-2 text-slate-600">A Rock/Ground type that rolls away to attack with incredible momentum.</p>
+          </div>
+        </div>
+        <div class="group transform rounded-4xl bg-white p-5 shadow-lg transition duration-300 hover:-translate-y-2 hover:scale-[1.01] hover:shadow-blue-200/50">
+          <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/144.png" alt="Articuno" class="mx-auto h-36 w-full object-contain bg-slate-100 rounded-[1.25rem] p-4 transition duration-300 group-hover:scale-105">
+          <div class="mt-4">
+            <h3 class="text-xl font-semibold">Articuno</h3>
+            <p class="mt-2 text-slate-600">An Ice/Flying legendary bird that freezes oceans with its wings.</p>
+          </div>
+        </div>
+        <div class="group transform rounded-4xl bg-white p-5 shadow-lg transition duration-300 hover:-translate-y-2 hover:scale-[1.01] hover:shadow-red-200/50">
+          <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/145.png" alt="Zapdos" class="mx-auto h-36 w-full object-contain bg-slate-100 rounded-[1.25rem] p-4 transition duration-300 group-hover:scale-105">
+          <div class="mt-4">
+            <h3 class="text-xl font-semibold">Zapdos</h3>
+            <p class="mt-2 text-slate-600">An Electric/Flying legendary that summons storms and lightning.</p>
+          </div>
+        </div>
+        <div class="group transform rounded-4xl bg-white p-5 shadow-lg transition duration-300 hover:-translate-y-2 hover:scale-[1.01] hover:shadow-orange-200/50">
+          <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/146.png" alt="Moltres" class="mx-auto h-36 w-full object-contain bg-slate-100 rounded-[1.25rem] p-4 transition duration-300 group-hover:scale-105">
+          <div class="mt-4">
+            <h3 class="text-xl font-semibold">Moltres</h3>
+            <p class="mt-2 text-slate-600">A Fire/Flying legendary that brings spring to harsh winters.</p>
+          </div>
+        </div>
+        <div class="group transform rounded-4xl bg-white p-5 shadow-lg transition duration-300 hover:-translate-y-2 hover:scale-[1.01] hover:shadow-cyan-200/50">
+          <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/134.png" alt="Vaporeon" class="mx-auto h-36 w-full object-contain bg-slate-100 rounded-[1.25rem] p-4 transition duration-300 group-hover:scale-105">
+          <div class="mt-4">
+            <h3 class="text-xl font-semibold">Vaporeon</h3>
+            <p class="mt-2 text-slate-600">A Water-type Eevee evolution that controls water with grace.</p>
+          </div>
+        </div>
+        <div class="group transform rounded-4xl bg-white p-5 shadow-lg transition duration-300 hover:-translate-y-2 hover:scale-[1.01] hover:shadow-yellow-200/50">
+          <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/135.png" alt="Jolteon" class="mx-auto h-36 w-full object-contain bg-slate-100 rounded-[1.25rem] p-4 transition duration-300 group-hover:scale-105">
+          <div class="mt-4">
+            <h3 class="text-xl font-semibold">Jolteon</h3>
+            <p class="mt-2 text-slate-600">An Electric-type Eevee evolution with blazing speed.</p>
+          </div>
+        </div>
+        <div class="group transform rounded-4xl bg-white p-5 shadow-lg transition duration-300 hover:-translate-y-2 hover:scale-[1.01] hover:shadow-red-200/50">
+          <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/136.png" alt="Flareon" class="mx-auto h-36 w-full object-contain bg-slate-100 rounded-[1.25rem] p-4 transition duration-300 group-hover:scale-105">
+          <div class="mt-4">
+            <h3 class="text-xl font-semibold">Flareon</h3>
+            <p class="mt-2 text-slate-600">A Fire-type Eevee evolution that radiates intense heat.</p>
+          </div>
+        </div>
+        <div class="group transform rounded-4xl bg-white p-5 shadow-lg transition duration-300 hover:-translate-y-2 hover:scale-[1.01] hover:shadow-pink-200/50">
+          <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/83.png" alt="Farfetch'd" class="mx-auto h-36 w-full object-contain bg-slate-100 rounded-[1.25rem] p-4 transition duration-300 group-hover:scale-105">
+          <div class="mt-4">
+            <h3 class="text-xl font-semibold">Farfetch'd</h3>
+            <p class="mt-2 text-slate-600">A Normal/Flying type that always carries a leek as a weapon.</p>
+          </div>
+        </div>
+        <div class="group transform rounded-4xl bg-white p-5 shadow-lg transition duration-300 hover:-translate-y-2 hover:scale-[1.01] hover:shadow-purple-200/50">
+          <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/95.png" alt="Onix" class="mx-auto h-36 w-full object-contain bg-slate-100 rounded-[1.25rem] p-4 transition duration-300 group-hover:scale-105">
+          <div class="mt-4">
+            <h3 class="text-xl font-semibold">Onix</h3>
+            <p class="mt-2 text-slate-600">A Rock/Ground type made of connected boulders with immense strength.</p>
+          </div>
+        </div>
+        <div class="group transform rounded-4xl bg-white p-5 shadow-lg transition duration-300 hover:-translate-y-2 hover:scale-[1.01] hover:shadow-green-200/50">
+          <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/63.png" alt="Abra" class="mx-auto h-36 w-full object-contain bg-slate-100 rounded-[1.25rem] p-4 transition duration-300 group-hover:scale-105">
+          <div class="mt-4">
+            <h3 class="text-xl font-semibold">Abra</h3>
+            <p class="mt-2 text-slate-600">A Psychic type that teleports away to escape danger instantly.</p>
+          </div>
+        </div>
+        <div class="group transform rounded-4xl bg-white p-5 shadow-lg transition duration-300 hover:-translate-y-2 hover:scale-[1.01] hover:shadow-red-200/50">
+          <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/35.png" alt="Clefairy" class="mx-auto h-36 w-full object-contain bg-slate-100 rounded-[1.25rem] p-4 transition duration-300 group-hover:scale-105">
+          <div class="mt-4">
+            <h3 class="text-xl font-semibold">Clefairy</h3>
+            <p class="mt-2 text-slate-600">A Fairy type said to come from the moon with celestial powers.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="mt-12 rounded-4xl bg-white p-8 shadow-2xl">
+        <h3 class="text-3xl font-bold mb-4">Why fans love Pokémon</h3>
+      <p class="text-slate-700 leading-8">Each Pokémon has unique abilities, types, and personalities that make them beloved by fans around the world. From strategic battles to exploring new regions, there is always something exciting to discover.</p>
+    </div>
+  </article>
+
+  <footer id="contact" class="bg-red-700 text-yellow-100 py-8">
+    <div class="max-w-6xl mx-auto px-4 text-center">
+      <p>© 2026 POKEMON FAN CLUB MADE BY ABHISHEK</p>
+    </div>
+  </footer>
+
+  <div id="chat-backdrop" class="hidden fixed inset-0 bg-slate-900/40 backdrop-blur-sm z-40"></div>
+
+  <button id="chat-launcher" onclick="openChatPopup()" class="fixed bottom-5 right-5 z-50 flex h-16 w-16 items-center justify-center rounded-full bg-yellow-400 text-slate-900 shadow-2xl shadow-yellow-400/40 transition hover:scale-105 focus:outline-none focus:ring-4 focus:ring-yellow-200" aria-label="Open chat assistant">
+    <span class="text-2xl">💬</span>
+  </button>
+
+  <div id="poke-chat-popup" class="hidden fixed bottom-5 right-5 z-50 w-full max-w-sm rounded-3xl shadow-2xl ring-1 ring-yellow-200 bg-linear-to-br from-yellow-50 via-white to-red-50 overflow-hidden border border-yellow-200">
+    <div class="flex items-center justify-between gap-3 bg-amber-400 p-4 text-slate-900 font-bold text-lg shadow-sm">
+      <div class="inline-flex items-center gap-2">
+        <span class="text-2xl">⚡</span>
+        PokéAI Assistant
+      </div>
+      <button onclick="closeChatPopup()" class="rounded-full bg-white/90 px-3 py-1 text-xs font-semibold uppercase tracking-[0.18em] text-slate-700 transition hover:bg-white">
+        Close
+      </button>
+    </div>
+
+    <div id="chat-box" class="h-80 overflow-y-auto p-4 space-y-4 bg-slate-100/90 ring-1 ring-yellow-100">
+      <div class="rounded-2xl bg-white p-4 shadow-sm border border-yellow-100 max-w-[80%]">
+        Hi Trainer 👋 Ask me anything about Pokémon, and I’ll teach you like a fun professor.
+      </div>
+    </div>
+
+    <div class="flex border-t border-yellow-200 bg-white">
+      <input
+        id="user-input"
+        type="text"
+        autocomplete="off"
+        placeholder="Ask Professor Pikachu..."
+        class="flex-1 p-4 text-slate-900 placeholder:text-slate-400 outline-none bg-transparent"
+      />
+      <button id="send-button" class="bg-yellow-500 text-slate-900 px-5 font-semibold transition hover:bg-yellow-600" aria-label="Send message">
+        Send
+      </button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
